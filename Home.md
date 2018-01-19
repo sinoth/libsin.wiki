@@ -2,4 +2,4 @@ Welcome to the libsin wiki!
 
 Test
 
-![Alt](Diagram.png)
+![Alt](https://github.com/sinoth/libsin/blob/master/Diagram.png)
