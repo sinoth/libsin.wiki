@@ -2,4 +2,4 @@ Welcome to the libsin wiki!
 
 Test
 
-![Alt](Untitled Diagram.png)
+![Alt](Untitled Diagram.xml)
